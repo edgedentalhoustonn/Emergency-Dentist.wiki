@@ -1,0 +1,39 @@
+`<p style="text-align: justify;">When a dental emergency strikes, time is of the essence. Whether it's a sudden toothache, a broken crown, or an accident involving your teeth, finding an emergency <strong style="mso-bidi-font-weight: normal;"><a href="https://www.edgedentalhouston.com/">dentist near me</a> </strong>becomes your top priority. The emergency dentist clinic offers comprehensive emergency dentistry services to help alleviate pain quickly and restore your smile with expert care.</p>
+<p style="text-align: justify;"></p>
+<h2 style="text-align: justify;"><a></a>Why You Need an Emergency Dentist</h2>
+<p style="text-align: justify;">Emergencies involving the teeth may occur when you are eating, taking part in sports or asleep. Some usual dental emergencies are:</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="mso-spacerun: yes;">&nbsp;</span>Severe tooth pain</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="mso-spacerun: yes;">&nbsp;</span>Knocked-out teeth</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="mso-spacerun: yes;">&nbsp;</span>Cracked or chipped teeth</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="mso-spacerun: yes;">&nbsp;</span>Lost fillings or crowns</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="mso-spacerun: yes;">&nbsp;</span>Infections or abscesses</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">If you do not take care of these issues, you could suffer even more dental complications. That is also why making sure a reliable <strong style="mso-bidi-font-weight: normal;">emergency dentist</strong> can help you with accidents and tooth pain is very important for your teeth.</p>
+<p style="text-align: justify;"></p>
+<p><img src="https://www.edgedentalhouston.com/wp-content/uploads/2022/09/Edge-Dental-Houston.jpg.webp" border="0" alt="" width="450" height="300" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2 style="text-align: justify;"><a></a>Emergency Dentist Near Me Fast, Reliable Help</h2>
+<p style="text-align: justify;">When looking to deal with an <a href="https://www.edgedentalhouston.com/emergency-dentistry/"><strong style="mso-bidi-font-weight: normal;">emergency dentist near me</strong></a>, ensure the dental centre is quick in responding, up-to-date with modern dental technology and can schedule me for treatment on the same day. If you have a dental emergency, our clinic cares for you promptly and efficiently. We will be here for you if you ever need urgent dental care.</p>
+<p style="text-align: justify;"></p>
+<h2 style="text-align: justify;"><a></a>Comprehensive Emergency Dentistry Services</h2>
+<p style="text-align: justify;">The dentist will handle <strong style="mso-bidi-font-weight: normal;">emergency dentistry</strong> for common and urgent dental issues. If you have an emergency injury or unexplained pain, you can rely on the knowledge of our team. We take time to look closely, apply state-of-the-art tools for diagnostics and create a custom plan to address pain and restore function.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;"><a></a>Cosmetic Dentistry for a Radiant Smile</h2>
+<p style="text-align: justify;">We are also excited to provide excellent cosmetic dentistry to our patients. After handling serious dental issues, people often choose to improve their teeth with suitable cosmetic treatments. No matter if you want a quick improvement or a brand new smile, our options can help you feel more confident and improve your smile.</p>
+<p style="text-align: justify;"></p>
+<h2 style="text-align: justify;"><a></a>Teeth Whitening Dentist Brighten Your Smile</h2>
+<p style="text-align: justify;">Whitening teeth is a common treatment offered by cosmetic dentistry. As a <strong style="mso-bidi-font-weight: normal;">teeth whitening dentist</strong>, rely on safe methods to remove the stains left by coffee, tea, smoking or aging. The treatments we give in the office and those you can use at home are customized for you and produce visible outcomes.</p>
+<p style="text-align: justify;"></p>
+<p><img src="https://www.edgedentalhouston.com/wp-content/uploads/2022/09/Edge-Dental-Office-Houston.jpg" border="0" alt="" width="450" height="300" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2 style="text-align: justify;"><a></a>The Dentist Near Me You Can Trust</h2>
+<p style="text-align: justify;">If you experience pain or need a better smile, choosing the right dentist located near me helps a lot. The health care providers are devoted, well-prepared and kind when providing any dental services. You all believe that everyone deserves to have a healthy and beautiful smile, at all times.</p>
+<p style="text-align: justify;"></p>
+<h2 style="text-align: justify;"><a></a>Why Choose Us?</h2>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]-->Same-day emergency appointments available</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]-->Advanced equipment and gentle techniques</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]-->Experienced emergency dentist on call</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]-->Comprehensive cosmetic and restorative services</p>
+<p style="margin-left: 0.5in; text-indent: -0.25in; text-align: justify;"><!-- [if !supportLists]--><span style="mso-list: Ignore;">●<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]-->Convenient location and flexible scheduling</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">For any emergency or<strong style="mso-bidi-font-weight: normal;"> cosmetic dentistry</strong> need, you can rely on the clinic. Whether you are helping with tooth pain or whitening someone&rsquo;s smile, they treat all of our patients with the utmost care.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">If you are searching for a dentist near me who offers compassionate, skilled, and timely care, look no further. Contact today to schedule your appointment or walk in for emergency dentistry services, you will be in expert hands.</p>`
